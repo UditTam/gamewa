@@ -1,0 +1,13 @@
+Motor Odyssey sky environments (CC0, Poly Haven)
+
+Day: Kloofendal 48d Partly Cloudy (Pure Sky) — Greg Zaal, Jarod Guest
+https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky
+
+Sunset: Evening Road 01 (Pure Sky) — Sergej Majboroda, Jarod Guest
+https://polyhaven.com/a/evening_road_01_puresky
+
+Night: Kloppenheim 02 (Pure Sky) — Greg Zaal, Jarod Guest
+https://polyhaven.com/a/kloppenheim_02_puresky
+
+The local sky.js file includes exposure-normalized HDR radiance encoded as logarithmic RGB atlases and lower-resolution reflection levels. All three are blended by the existing day/night cycle.
+Place index.html, studio.js, town.js and sky.js beside your existing models directory. No HDRI downloads are needed at game startup.
